@@ -1,7 +1,14 @@
+use crate::{compute_alignment, init, AlignResult, Sequence, SEQUENCE_COUNT, SEQUENCE_SIZE};
 use std::cmp::max;
-use crate::{
-    compute_alignment, init, AlignResult, Sequence, SEQUENCE_COUNT, SEQUENCE_SIZE,
-};
+
+// #[test]
+// fn simple_test() {
+//     let seq1 = vec![[0, 1, 2, 3]];
+//     let seq2 = vec![[0, 1, 3, 2]];
+
+//     let res = compute_alignment(&seq1, &seq2);
+//     println!("{:?}", res);
+// }
 
 #[test]
 fn validate() {
